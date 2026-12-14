@@ -1,0 +1,265 @@
+{
+ "wild_n": 17933,
+ "wild_repos": {
+  "angular/angular": 5491,
+  "microsoft/vscode-eslint": 7,
+  "nestjs/nest": 2008,
+  "prisma/prisma": 5000,
+  "sveltejs/kit": 1600,
+  "vitejs/vite": 1774,
+  "vuejs/core": 504,
+  "withastro/astro": 1549
+ },
+ "wild_counts": {
+  "chore": 1447,
+  "doc": 3932,
+  "feat": 1959,
+  "fix": 6843,
+  "refactor": 2566,
+  "test": 1186
+ },
+ "wild": {
+  "tfidf_orig": {
+   "acc": 0.4254,
+   "macro_f1": 0.4005,
+   "per_class_recall": {
+    "chore": 0.292,
+    "doc": 0.41,
+    "feat": 0.504,
+    "fix": 0.434,
+    "refactor": 0.379,
+    "test": 0.56
+   }
+  },
+  "msg_plus_files": {
+   "acc": 0.4593,
+   "macro_f1": 0.36,
+   "per_class_recall": {
+    "chore": 0.172,
+    "doc": 0.259,
+    "feat": 0.331,
+    "fix": 0.793,
+    "refactor": 0.119,
+    "test": 0.496
+   }
+  },
+  "msg_plus_files_balanced": {
+   "acc": 0.4424,
+   "macro_f1": 0.4102,
+   "per_class_recall": {
+    "chore": 0.301,
+    "doc": 0.423,
+    "feat": 0.554,
+    "fix": 0.493,
+    "refactor": 0.253,
+    "test": 0.612
+   }
+  }
+ },
+ "by_tag": {
+  "tfidf_orig": [
+   {
+    "tag": "bug",
+    "label": "fix",
+    "n": 279,
+    "acc": 0.552
+   },
+   {
+    "tag": "bugfix",
+    "label": "fix",
+    "n": 831,
+    "acc": 0.659
+   },
+   {
+    "tag": "chore",
+    "label": "chore",
+    "n": 1085,
+    "acc": 0.404
+   },
+   {
+    "tag": "doc",
+    "label": "doc",
+    "n": 186,
+    "acc": 0.72
+   },
+   {
+    "tag": "docs",
+    "label": "doc",
+    "n": 393,
+    "acc": 0.636
+   },
+   {
+    "tag": "feat",
+    "label": "feat",
+    "n": 1068,
+    "acc": 0.559
+   },
+   {
+    "tag": "fix",
+    "label": "fix",
+    "n": 6085,
+    "acc": 0.497
+   },
+   {
+    "tag": "fixed",
+    "label": "fix",
+    "n": 228,
+    "acc": 0.658
+   },
+   {
+    "tag": "refactor",
+    "label": "refactor",
+    "n": 857,
+    "acc": 0.515
+   },
+   {
+    "tag": "test",
+    "label": "test",
+    "n": 1047,
+    "acc": 0.613
+   },
+   {
+    "tag": "tests",
+    "label": "test",
+    "n": 395,
+    "acc": 0.587
+   }
+  ],
+  "msg_plus_files": [
+   {
+    "tag": "bug",
+    "label": "fix",
+    "n": 279,
+    "acc": 0.774
+   },
+   {
+    "tag": "bugfix",
+    "label": "fix",
+    "n": 831,
+    "acc": 0.964
+   },
+   {
+    "tag": "chore",
+    "label": "chore",
+    "n": 1085,
+    "acc": 0.352
+   },
+   {
+    "tag": "doc",
+    "label": "doc",
+    "n": 186,
+    "acc": 0.677
+   },
+   {
+    "tag": "docs",
+    "label": "doc",
+    "n": 393,
+    "acc": 0.532
+   },
+   {
+    "tag": "feat",
+    "label": "feat",
+    "n": 1068,
+    "acc": 0.397
+   },
+   {
+    "tag": "fix",
+    "label": "fix",
+    "n": 6085,
+    "acc": 0.89
+   },
+   {
+    "tag": "fixed",
+    "label": "fix",
+    "n": 228,
+    "acc": 0.978
+   },
+   {
+    "tag": "refactor",
+    "label": "refactor",
+    "n": 857,
+    "acc": 0.385
+   },
+   {
+    "tag": "test",
+    "label": "test",
+    "n": 1047,
+    "acc": 0.713
+   },
+   {
+    "tag": "tests",
+    "label": "test",
+    "n": 395,
+    "acc": 0.777
+   }
+  ],
+  "msg_plus_files_balanced": [
+   {
+    "tag": "bug",
+    "label": "fix",
+    "n": 279,
+    "acc": 0.556
+   },
+   {
+    "tag": "bugfix",
+    "label": "fix",
+    "n": 831,
+    "acc": 0.899
+   },
+   {
+    "tag": "chore",
+    "label": "chore",
+    "n": 1085,
+    "acc": 0.492
+   },
+   {
+    "tag": "doc",
+    "label": "doc",
+    "n": 186,
+    "acc": 0.801
+   },
+   {
+    "tag": "docs",
+    "label": "doc",
+    "n": 393,
+    "acc": 0.679
+   },
+   {
+    "tag": "feat",
+    "label": "feat",
+    "n": 1068,
+    "acc": 0.585
+   },
+   {
+    "tag": "fix",
+    "label": "fix",
+    "n": 6085,
+    "acc": 0.686
+   },
+   {
+    "tag": "fixed",
+    "label": "fix",
+    "n": 228,
+    "acc": 0.908
+   },
+   {
+    "tag": "refactor",
+    "label": "refactor",
+    "n": 857,
+    "acc": 0.564
+   },
+   {
+    "tag": "test",
+    "label": "test",
+    "n": 1047,
+    "acc": 0.82
+   },
+   {
+    "tag": "tests",
+    "label": "test",
+    "n": 395,
+    "acc": 0.848
+   }
+  ]
+ }
+}
